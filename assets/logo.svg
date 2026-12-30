@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="Claude 节奏 Logo">
+  <defs>
+    <linearGradient id="warmSpark" x1="26" y1="26" x2="102" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E08B63"/>
+      <stop offset="100%" stop-color="#C85D3B"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#warmSpark)" stroke-width="9" stroke-linecap="round">
+    <line x1="64" y1="20" x2="64" y2="108"/>
+    <line x1="20" y1="64" x2="108" y2="64"/>
+    <line x1="33" y1="33" x2="95" y2="95"/>
+    <line x1="95" y1="33" x2="33" y2="95"/>
+  </g>
+  <circle cx="64" cy="64" r="10" fill="url(#warmSpark)"/>
+</svg>

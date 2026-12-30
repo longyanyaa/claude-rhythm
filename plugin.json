@@ -1,0 +1,21 @@
+{
+  "name": "claude-rhythm",
+  "displayName": "Claude 节奏",
+  "version": "1.0.0",
+  "description": "原生实现 Claude 风格的透明执行节奏：边做边用简短话术汇报发现与下一步、多步骤任务自动维护进度清单，并杜绝静默黑盒与空泛寒暄。",
+  "author": {
+    "name": "longyanyaa",
+    "url": "https://github.com/longyanyaa"
+  },
+  "homepage": "https://github.com/longyanyaa/claude-rhythm#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/longyanyaa/claude-rhythm.git"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "排查当前项目的报错并边查边同步进展",
+    "梳理这个仓库的结构并给出重构步骤",
+    "帮我定位并验证这个功能的性能瓶颈"
+  ]
+}
